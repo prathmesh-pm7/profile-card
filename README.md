@@ -15,5 +15,5 @@ A responsive profile card built using HTML and CSS.
 ## Author
 Prathmesh Masurkar
 
-##View
+## View
 https://profile-card-hazel-omega.vercel.app/
