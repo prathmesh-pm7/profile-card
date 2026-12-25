@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f1f3f5">
+  <meta name="theme-color" content="#eeeae4">
   <title>Prathmesh Masurkar | Profile</title>
   <style>
     * {
@@ -13,173 +13,217 @@
     body {
       margin: 0;
       min-height: 100vh;
-      padding: 28px;
+      padding: 32px 18px;
       display: grid;
       place-items: center;
-      background: #f1f3f5;
-      color: #202b38;
+      background: #eeeae4;
+      color: #293443;
       font-family: Arial, Helvetica, sans-serif;
     }
 
     .profile-card {
       width: 100%;
-      max-width: 720px;
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      gap: 32px;
-      align-items: center;
-      padding: 36px;
-      background: #ffffff;
-      border: 1px solid #dce2e8;
-      border-radius: 10px;
-      box-shadow: 0 8px 24px rgba(29, 45, 62, 0.07);
+      max-width: 390px;
+      overflow: hidden;
+      background: #fffefa;
+      border: 1px solid #ded8cf;
+      box-shadow: 0 14px 36px rgba(43, 48, 55, 0.12);
     }
 
-    .photo {
-      display: block;
-      width: 190px;
-      height: 220px;
+    .card-header {
+      min-height: 112px;
+      padding: 30px 24px 42px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      background: #293747;
+      color: #fffefa;
+      text-align: center;
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .header-subtitle {
+      margin: 8px 0 0;
+      color: #d4d9dc;
+      font-size: 11px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+    }
+
+    .photo-band {
+      height: 74px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      background: #b77b6b;
+    }
+
+    .profile-photo {
+      position: absolute;
+      top: -30px;
+      width: 124px;
+      height: 124px;
       object-fit: cover;
       object-position: center;
-      border-radius: 6px;
-      background: #e6eaee;
+      border: 5px solid #fffefa;
+      border-radius: 50%;
+      background: #e5ded5;
     }
 
-    .eyebrow {
-      margin: 0 0 10px;
-      color: #526b86;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
+    .card-content {
+      padding: 48px 34px 30px;
+      text-align: center;
     }
 
     h1 {
       margin: 0;
-      color: #172536;
-      font-size: 32px;
-      line-height: 1.2;
-      font-weight: 700;
+      color: #263445;
+      font-size: 25px;
+      line-height: 1.25;
     }
 
     .role {
-      margin: 9px 0 18px;
-      color: #526b86;
-      font-size: 16px;
+      margin: 7px 0 22px;
+      color: #a56658;
+      font-size: 13px;
       font-weight: 600;
+      letter-spacing: 0.4px;
     }
 
     .bio {
-      max-width: 420px;
       margin: 0;
-      color: #4b5662;
-      font-size: 14px;
+      color: #5d6268;
+      font-size: 13px;
       line-height: 1.75;
     }
 
-    .divider {
-      height: 1px;
-      margin: 21px 0 16px;
-      background: #e4e8ec;
+    .details {
+      margin: 24px 0 0;
+      padding: 18px 0 0;
+      border-top: 1px solid #e9e3db;
+      text-align: left;
     }
 
-    .skills {
-      margin: 0;
-      color: #596573;
-      font-size: 13px;
-      line-height: 1.7;
-    }
-
-    .skills strong {
-      color: #26384b;
-    }
-
-    .links {
-      display: flex;
+    .detail-row {
+      display: grid;
+      grid-template-columns: 105px 1fr;
       gap: 10px;
-      margin-top: 22px;
+      margin: 10px 0;
+      font-size: 12px;
+      line-height: 1.5;
     }
 
-    .links a {
-      display: inline-block;
-      padding: 9px 15px;
-      border: 1px solid #263f59;
-      border-radius: 5px;
-      color: #ffffff;
-      background: #263f59;
-      font-size: 13px;
+    .detail-label {
+      color: #a56658;
+      font-weight: 700;
+    }
+
+    .detail-value {
+      color: #424b55;
+    }
+
+    .social-bar {
+      min-height: 54px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      background: #293747;
+    }
+
+    .social-bar a {
+      color: #fffefa;
+      font-size: 12px;
       font-weight: 600;
       text-decoration: none;
     }
 
-    .links a.secondary {
-      color: #263f59;
-      background: #ffffff;
+    .social-bar a:hover {
+      color: #e1b4a7;
+      text-decoration: underline;
     }
 
-    .links a:hover {
-      background: #405d7a;
-      border-color: #405d7a;
-      color: #ffffff;
+    .bottom-band {
+      height: 15px;
+      background: #b77b6b;
     }
 
-    .links a:focus-visible {
-      outline: 2px solid #526b86;
-      outline-offset: 3px;
+    .social-bar a:focus-visible {
+      outline: 2px solid #e1b4a7;
+      outline-offset: 4px;
     }
 
-    @media (max-width: 600px) {
-      body {
-        padding: 18px;
-      }
-
+    @media (max-width: 420px) {
       .profile-card {
-        grid-template-columns: 1fr;
-        gap: 22px;
-        padding: 26px;
+        max-width: 350px;
       }
 
-      .photo {
-        width: 128px;
-        height: 148px;
+      .card-content {
+        padding-right: 25px;
+        padding-left: 25px;
       }
 
       h1 {
-        font-size: 28px;
+        font-size: 23px;
       }
     }
   </style>
 </head>
 <body>
   <main class="profile-card">
-    <img
-      class="photo"
-      src="WIN_20260611_22_40_39_Pro.jpg"
-      alt="Portrait of Prathmesh Masurkar"
-    >
+    <header class="card-header">
+      <div>
+        <p class="header-title">PRATHMESH MASURKAR</p>
+        <p class="header-subtitle">Personal Profile</p>
+      </div>
+    </header>
 
-    <section>
-      <p class="eyebrow">Computer Engineering</p>
+    <div class="photo-band">
+      <img
+        class="profile-photo"
+        src="WIN_20260611_22_40_39_Pro.jpg"
+        alt="Portrait of Prathmesh Masurkar"
+      >
+    </div>
+
+    <section class="card-content">
       <h1>Prathmesh Masurkar</h1>
-      <p class="role">Student · Aspiring Software Developer</p>
+      <p class="role">Computer Engineering Student</p>
 
       <p class="bio">
-        I'm learning software development through hands-on projects.
-        I enjoy exploring how things work, solving problems, and turning
-        what I learn into practical applications.
+        Learning by building, experimenting, and solving practical
+        problems through code.
       </p>
 
-      <div class="divider"></div>
-
-      <p class="skills"><strong>Currently learning</strong><br>
-        HTML · CSS · JavaScript · Python
-      </p>
-
-      <nav class="links" aria-label="Social links">
-        <a href="https://github.com/prathmesh-pm7" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="secondary" href="https://www.linkedin.com/in/prathmesh-masurkar-523b43322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </nav>
+      <div class="details">
+        <div class="detail-row">
+          <span class="detail-label">FOCUS</span>
+          <span class="detail-value">Software Development</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">LEARNING</span>
+          <span class="detail-value">HTML, CSS, JavaScript, Python</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">INTEREST</span>
+          <span class="detail-value">Building useful projects</span>
+        </div>
+      </div>
     </section>
+
+    <nav class="social-bar" aria-label="Social links">
+      <a href="https://github.com/prathmesh-pm7" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/prathmesh-masurkar-523b43322/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+
+    <div class="bottom-band"></div>
   </main>
 </body>
 </html>
